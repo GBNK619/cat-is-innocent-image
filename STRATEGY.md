@@ -37,3 +37,5 @@ supersampled and downsampled for clean edges, then encoded by a hand-written
 PNG writer using only Node.js built-ins. The output is deterministic: no
 randomness, dates, network or external assets, so every run produces the
 same picture.
+
+Validation: ran main.ts twice from a foreign cwd; entry.png byte-identical both runs (39,199 bytes, 1024x1024), scene viewed and readable at thumbnail size.
